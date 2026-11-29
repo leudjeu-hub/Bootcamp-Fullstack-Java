@@ -25,6 +25,7 @@ UI = {
  "doneTitle": "Bravo, tu as terminé le bootcamp !",
  "doneText": "Vérifie que ton projet LibraStock est en ligne, que ta CI est verte et que ton README est prêt pour les recruteurs.",
  "doneBtn": "Retour au programme", "menu": "Menu des leçons", "goals": "Objectifs de la leçon",
+ "courseMenu": "Choisir un parcours", "courseHint": "Même projet, même front React : seule la partie serveur change.",
 },
 "en": {
  "title": "Fullstack Java Bootcamp – 16 weeks",
@@ -50,6 +51,7 @@ UI = {
  "doneTitle": "Well done, you finished the bootcamp!",
  "doneText": "Check that your LibraStock project is online, your CI is green and your README is ready for recruiters.",
  "doneBtn": "Back to the programme", "menu": "Lessons menu", "goals": "Lesson goals",
+ "courseMenu": "Choose a track", "courseHint": "Same project, same React front end: only the server side changes.",
 },
 "de": {
  "title": "Bootcamp Fullstack Java – 16 Wochen",
@@ -75,5 +77,28 @@ UI = {
  "doneTitle": "Glückwunsch, du hast das Bootcamp abgeschlossen!",
  "doneText": "Prüfe, ob dein LibraStock-Projekt online ist, deine CI grün ist und deine README für Recruiter bereit ist.",
  "doneBtn": "Zurück zum Programm", "menu": "Lektionsmenü", "goals": "Lernziele",
+ "courseMenu": "Kurs wählen", "courseHint": "Gleiches Projekt, gleiches React-Frontend: Nur die Serverseite ändert sich.",
+},
+}
+
+# Parcours disponibles (menu déroulant en haut de la page)
+COURSES = {
+"java": {"icon": "☕", "name": "Fullstack Java", "stack": "Java 21 · Spring Boot · MySQL · React",
+         "storage": "bootcamp-fullstack-java-v1", "hash": "",
+         "chips": ["Git", "Java 21", "SQL", "MySQL", "Spring Boot", "JPA", "JWT", "HTML", "CSS", "React", "GitHub Actions", "Docker"]},
+"python": {"icon": "🐍", "name": "Fullstack Python", "stack": "Python 3.12 · FastAPI · PostgreSQL · React",
+           "storage": "bootcamp-fullstack-python-v1", "hash": "py",
+           "chips": ["Git", "Python 3.12", "SQL", "PostgreSQL", "FastAPI", "Pydantic", "SQLAlchemy", "JWT", "pytest", "React", "GitHub Actions", "Docker"]},
+}
+
+# Textes de l'interface propres à un parcours (remplacent ceux de UI)
+COURSE_UI = {
+"python": {
+ "fr": {"title": "Bootcamp Fullstack Python – 16 semaines",
+        "h1": "Deviens développeur <em>Fullstack Python</em> en 16 semaines"},
+ "en": {"title": "Fullstack Python Bootcamp – 16 weeks",
+        "h1": "Become a <em>Fullstack Python</em> developer in 16 weeks"},
+ "de": {"title": "Bootcamp Fullstack Python – 16 Wochen",
+        "h1": "Werde <em>Fullstack-Python</em>-Entwickler in 16 Wochen"},
 },
 }
